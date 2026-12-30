@@ -503,6 +503,12 @@ curl -X POST http://localhost:8000/api/v1/meetings/{id}/finish \
 
 ---
 
+## 👤 Pengelola Repositori
+
+**[Raka Alpiansyah](https://github.com/rakaalpiansyah)** · [LinkedIn](https://www.linkedin.com/in/rakaalpiansyah) · [Portofolio](https://rakaalpiansyah.site/)
+
+---
+
 ## 📄 License
 
 MIT License — Free to use for educational and commercial purposes.
